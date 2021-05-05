@@ -1,5 +1,4 @@
-* General Meeting Practice
-  * 10 minute break, every hour
+* 10 minute break, every hour
 * Work Responsibility
   * Each team member is responsible for completing their assigned work
     * High priority with Pair programming
